@@ -41,7 +41,7 @@ def main():
             for bullet in shots:
                 if asteroid.collides_with(bullet) == True:
                     bullet.kill()
-                    asteroid.kill()
+                    asteroid.split()
 
 
         screen.fill("black")

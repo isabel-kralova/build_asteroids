@@ -38,6 +38,11 @@ def main():
                 print("Game over!")
                 sys.exit()
 
+            for bullet in shots:
+                if asteroid.collides_with(bullet) == True:
+                    bullet.kill()
+                    asteroid.kill()
+
 
         screen.fill("black")
 
